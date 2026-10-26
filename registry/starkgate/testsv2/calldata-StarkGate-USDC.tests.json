@@ -1,15 +1,7 @@
 {
   "$schema": "../../../specs/erc7730-tests-v2.schema.json",
   "descriptor": "../calldata-StarkGate-USDC.json",
-  "dataProvider": {
-    "tokens": {
-      "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
-        "symbol": "USDC",
-        "decimals": 6,
-        "name": "USD Coin"
-      }
-    }
-  },
+  "dataProvider": { "tokens": { "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": { "symbol": "USDC", "decimals": 6, "name": "USD Coin" } } },
   "tests": [
     {
       "description": "Bridge USDC deposit - chain 1",
@@ -19,18 +11,9 @@
         "intent": "Bridge",
         "owner": "StarkWare",
         "fields": [
-          {
-            "label": "Amount to deposit",
-            "value": "50000.0001 USDC"
-          },
-          {
-            "label": "Recipient",
-            "value": "848070299526053948392933376246726704394421589282140038660100964094775378685"
-          },
-          {
-            "label": "Deposit fee",
-            "value": "0.000047109099284286 ETH"
-          }
+          { "label": "Amount to deposit", "value": "50000.0001 USDC" },
+          { "label": "Recipient", "value": "848070299526053948392933376246726704394421589282140038660100964094775378685" },
+          { "label": "Deposit fee", "value": "0.000047109099284286 ETH" }
         ],
         "interpolatedIntent": "Bridge 50000.0001 USDC to 848070299526053948392933376246726704394421589282140038660100964094775378685"
       }
@@ -43,18 +26,9 @@
         "intent": "Bridge",
         "owner": "StarkWare",
         "fields": [
-          {
-            "label": "Amount to deposit",
-            "value": "12020 USDC"
-          },
-          {
-            "label": "Recipient",
-            "value": "2727498072221247912140356561019870421352996314767895322445648859463835388033"
-          },
-          {
-            "label": "Deposit fee",
-            "value": "0.001559814887604225 ETH"
-          }
+          { "label": "Amount to deposit", "value": "12020 USDC" },
+          { "label": "Recipient", "value": "2727498072221247912140356561019870421352996314767895322445648859463835388033" },
+          { "label": "Deposit fee", "value": "0.001559814887604225 ETH" }
         ],
         "interpolatedIntent": "Bridge 12020 USDC to 2727498072221247912140356561019870421352996314767895322445648859463835388033"
       }
@@ -67,26 +41,11 @@
         "intent": "Bridge",
         "owner": "StarkWare",
         "fields": [
-          {
-            "label": "Amount to deposit",
-            "value": "1 USDC"
-          },
-          {
-            "label": "Recipient",
-            "value": "2510283560797335772599998899919496871742628927807501856496076921931338381890"
-          },
-          {
-            "label": "Message",
-            "value": "1306536635971835045877728804588699784259190193673"
-          },
-          {
-            "label": "Message",
-            "value": "10490672"
-          },
-          {
-            "label": "Deposit fee",
-            "value": "0.000081395003480577 ETH"
-          }
+          { "label": "Amount to deposit", "value": "1 USDC" },
+          { "label": "Recipient", "value": "2510283560797335772599998899919496871742628927807501856496076921931338381890" },
+          { "label": "Message", "value": "1306536635971835045877728804588699784259190193673" },
+          { "label": "Message", "value": "10490672" },
+          { "label": "Deposit fee", "value": "0.000081395003480577 ETH" }
         ],
         "interpolatedIntent": "Bridge 1 USDC to 2510283560797335772599998899919496871742628927807501856496076921931338381890"
       }
